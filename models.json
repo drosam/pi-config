@@ -27,7 +27,7 @@
         "gpt-6-luna": {
           "contextWindow": 500000
         },
-        "gpt-6.2-astra": {
+        "gpt-6.3-astra": {
           "contextWindow": 500000
         }
       }

@@ -10,16 +10,17 @@
     "openai-codex/gpt-6.2-sol",
     "openai-codex/gpt-6.1-terra",
     "openai-codex/gpt-6-luna",
-    "openai-codex/gpt-6.2-astra"
+    "openai-codex/gpt-6.3-astra"
   ],
   "packages": [
     "https://github.com/MasuRii/pi-permission-system",
     "npm:pi-lsp-extension"
   ],
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "deviceId": "e921234f-8a2f-472e-b716-5f0fc58838c7",
   "extensionChangelogVersions": {
     "{\"source\":\"https://github.com/MasuRii/pi-permission-system\",\"scope\":\"user\"}": "0.8.0",
     "{\"source\":\"npm:pi-lsp-extension\",\"scope\":\"user\"}": "1.4.0"
-  }
+  },
+  "radiusIntroShown": true
 }
