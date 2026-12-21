@@ -6,29 +6,29 @@
       },
       "modelOverrides": {
         "claude-opus-5-5": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         },
         "claude-sonnet-5-5": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         },
         "claude-fable-5-2": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         }
       }
     },
     "openai-codex": {
       "modelOverrides": {
         "gpt-6.2-sol": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         },
         "gpt-6.1-terra": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         },
         "gpt-6-luna": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         },
         "gpt-6.3-astra": {
-          "contextWindow": 500000
+          "contextWindow": 250000
         }
       }
     }
