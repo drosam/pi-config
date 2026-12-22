@@ -1,11 +1,11 @@
 {
   "theme": "dark",
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-5-5",
+  "defaultModel": "claude-opus-5-6",
   "defaultThinkingLevel": "medium",
   "enabledModels": [
-    "anthropic/claude-sonnet-5-5",
-    "anthropic/claude-opus-5-5",
+    "anthropic/claude-sonnet-5-6",
+    "anthropic/claude-opus-5-6",
     "anthropic/claude-fable-5-2",
     "openai-codex/gpt-6.2-sol",
     "openai-codex/gpt-6.1-terra",
@@ -16,7 +16,7 @@
     "https://github.com/MasuRii/pi-permission-system",
     "npm:pi-lsp-extension"
   ],
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.11.0",
   "deviceId": "e921234f-8a2f-472e-b716-5f0fc58838c7",
   "extensionChangelogVersions": {
     "{\"source\":\"https://github.com/MasuRii/pi-permission-system\",\"scope\":\"user\"}": "0.8.0",
